@@ -1,0 +1,6 @@
+{
+  "name": "QuantumTrade AI",
+  "description": "Institutional-Grade AI Autonomous Trading Platform, Market Intelligence & Automated Bot Engine",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
